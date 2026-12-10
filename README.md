@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👾 whoami
 
-<!--
-**blvk0000-sys/blvk0000-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+blvk. IT support, moving into cloud engineering ☁️
 
-Here are some ideas to get you started:
+Learning security on the side, mostly web and windows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🔍 into
+
+- 🌐 web vulns
+- 🪟 windows vulns
+- 🏴 CTFs, just starting
+- 🗄️ old reversing sites like fravia and searchlores
+
+# 📦 projects
+
+- 🗄️ [old-web-archive](https://github.com/YOUR-USERNAME/old-web-archive): old reversing sites mirrored into docker images, served locally with nginx
+
+# 🛠️ tools
+
+`linux` `windows` `docker` `python` `git`
